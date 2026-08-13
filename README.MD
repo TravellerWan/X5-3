@@ -2,6 +2,21 @@
 
 This repository contains a ROS 2 workspace for an RDK X5 intelligent vehicle competition project. It provides chassis control, camera bringup, YOLO obstacle detection, QR-code recognition, competition motion control, and vision-language model image analysis.
 
+## Competition Registration
+
+- Team: 红薯烤地瓜
+- University: Wuhan University of Science and Technology
+- Team leader: 都正梓
+- Advisor: 段伟
+- Team members: 都正梓, 尹梓豪, 沈楚航, 王艺博, 万佳奇
+- Competition group: D-Robotics Intelligent Healthcare Challenge (Undergraduate)
+- RDK model: RDK X5
+- Competition mode: Fully autonomous
+
+## Technical Approach and System Architecture
+
+The system uses the RDK X5 as its main computing platform and ROS 2 to coordinate the camera, chassis, perception, and control nodes. Camera images are processed by a YOLO obstacle detector, a QR-code node recognizes task markers, and a vision-language model analyzes designated image content. The competition controller combines perception results into motion commands, which are executed by the chassis driver.
+
 ## Target Environment
 
 - RDK X5
@@ -86,4 +101,3 @@ See [启动文档.md](启动文档.md) for additional launch commands.
 - The `.bin` files under `config/` and the ROS packages are inference models required on the target device.
 - The repository contains ARM64-specific third-party dependencies intended for the RDK X5.
 - Generated `build/`, `install/`, and `log/` directories are not tracked.
-
